@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">GPTAssistantService</string>
+    <string name="accessibility_service_label">GPT Assistant Service</string>
     <string name="accessibility_service_description">Chat GPT query service</string>
 </resources>
